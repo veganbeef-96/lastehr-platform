@@ -1,10 +1,6 @@
-# Last EHR (brainstorming copy)
+# Last EHR
 
 An experiment in putting an AI assistant in front of electronic health record (EHR) data, using the FHIR standard. The assistant can search and read patient records. Any change it wants to make is shown to a human for approval before it is saved.
-
-> **This is an unofficial, personal brainstorming copy.** It is not the official project and is not affiliated with or endorsed by its original maintainers, Medplum, or Vercel. The original project is at <https://github.com/cbetz/last-ehr>.
->
-> Use synthetic data only. This is not medical software and must not be used for patient care.
 
 **It reads the chart broadly.** 25 of [US Core 9.0.0](https://hl7.org/fhir/us/core/)'s 27 readable resource types, across 23 patient-scoped sections, following references so authors, encounters, and provenance stop being dead pointers. The coverage page lists the ceiling and what is not yet readable: [docs/fhir-coverage.md](./docs/fhir-coverage.md).
 
